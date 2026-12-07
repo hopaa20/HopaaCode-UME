@@ -1,0 +1,529 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>HopaaCode UME — Universal Model Engine for Windows</title>
+    <meta
+      name="description"
+      content="HopaaCode UME is a native Windows desktop app for running GGUF models locally, with optional CUDA/Vulkan acceleration, cloud providers, agents, plugins and an OpenAI-compatible local API."
+    />
+    <meta name="theme-color" content="#070a12" />
+    <meta property="og:title" content="HopaaCode UME — Universal Model Engine" />
+    <meta
+      property="og:description"
+      content="ONE ENGINE. EVERY MODEL. UNLIMITED POSSIBILITIES. A native Windows app for local and cloud AI."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://hopaa20.github.io/HopaaCode-UME/" />
+    <meta property="og:site_name" content="HopaaCode UME" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="ar_AR" />
+    <meta property="og:image" content="https://hopaa20.github.io/HopaaCode-UME/assets/screenshot.png" />
+    <meta
+      property="og:image:alt"
+      content="HopaaCode UME desktop window showing the dashboard"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="HopaaCode UME — Universal Model Engine" />
+    <meta
+      name="twitter:description"
+      content="A native Windows app for local and cloud AI. Run GGUF models on your hardware, add providers when you choose."
+    />
+    <meta
+      name="twitter:image"
+      content="https://hopaa20.github.io/HopaaCode-UME/assets/screenshot.png"
+    />
+    <link rel="canonical" href="https://hopaa20.github.io/HopaaCode-UME/" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "HopaaCode UME",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Windows 10, Windows 11",
+        "softwareVersion": "0.1.0",
+        "description": "A native Windows desktop app for running GGUF models locally, with optional cloud providers, agents, plugins and an OpenAI-compatible local API.",
+        "url": "https://hopaa20.github.io/HopaaCode-UME/",
+        "downloadUrl": "https://github.com/hopaa20/HopaaCode-UME/releases/latest",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "author": {
+          "@type": "Organization",
+          "name": "HopaaCode",
+          "url": "https://www.facebook.com/share/1AH7px8mXe/"
+        }
+      }
+    </script>
+    <link rel="icon" href="assets/icon.png" />
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main" data-i18n="a11y.skip">Skip to content</a>
+
+    <header class="site-header" id="top">
+      <div class="wrap header-inner">
+        <a class="brand" href="#top" aria-label="HopaaCode UME home">
+          <img src="assets/icon.png" alt="" width="36" height="36" />
+          <span class="brand-text">
+            <strong>HOPAACODE</strong>
+            <small>UME</small>
+          </span>
+        </a>
+
+        <nav class="nav" id="nav" aria-label="Main">
+          <a href="#features" data-i18n="nav.features">Features</a>
+          <a href="#screens" data-i18n="nav.screens">Screens</a>
+          <a href="#downloads" data-i18n="nav.downloads">Downloads</a>
+          <a href="#membership" data-i18n="nav.membership">Membership</a>
+          <a href="#faq" data-i18n="nav.faq">FAQ</a>
+        </nav>
+
+        <div class="header-actions">
+          <button class="lang" id="langToggle" type="button" aria-label="Switch language">
+            <span data-i18n="lang.other">العربية</span>
+          </button>
+          <a
+            class="btn ghost small"
+            href="https://github.com/hopaa20/HopaaCode-UME"
+            target="_blank"
+            rel="noopener"
+            >GitHub</a
+          >
+          <a class="btn primary small" href="#downloads" data-i18n="nav.download"
+            >Download</a
+          >
+          <button class="menu" id="menuToggle" type="button" aria-label="Menu">☰</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="glow glow-a"></div>
+        <div class="glow glow-b"></div>
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <div class="pill">
+              <span class="dot"></span>
+              <span data-i18n="hero.badge">v0.1.0 · Windows 10/11 x64</span>
+            </div>
+            <h1 data-i18n="hero.title">
+              ONE ENGINE.<br />EVERY MODEL.<br /><span>UNLIMITED POSSIBILITIES.</span>
+            </h1>
+            <p class="lede" data-i18n="hero.sub">
+              A native Windows desktop application for local AI. Run GGUF models on your own
+              hardware, add cloud providers when you choose, and keep your data on your machine.
+            </p>
+            <div class="cta-row">
+              <a class="btn primary" href="#downloads" data-i18n="hero.download"
+                >Download for Windows</a
+              >
+              <a
+                class="btn ghost"
+                href="https://github.com/hopaa20/HopaaCode-UME"
+                target="_blank"
+                rel="noopener"
+                data-i18n="hero.github"
+                >View on GitHub</a
+              >
+            </div>
+            <p class="fine" data-i18n="hero.note">
+              Free to download. Unsigned build — verify the SHA-256 digest before running.
+            </p>
+          </div>
+
+          <div class="hero-shot">
+            <div class="window">
+              <div class="window-bar">
+                <span class="traffic"></span>
+                <span class="window-title">HopaaCode UME</span>
+              </div>
+              <img
+                src="assets/screenshot.png"
+                alt="HopaaCode UME desktop window showing the Command Center"
+                width="1280"
+                height="860"
+                loading="eager"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="update-banner wrap" id="update" aria-labelledby="update-title">
+        <div>
+          <strong id="update-title" data-i18n="update.title"
+            >Updated 2026-12-08 — cloud providers now work in Chat</strong
+          >
+          <p data-i18n="update.body">
+            The rebuilt 0.1.0 packages fix the model source: choose any configured provider in
+            Chat, load its live model list, and route the request explicitly. SHA-256 digests
+            changed, so re-download if you installed the earlier build.
+          </p>
+        </div>
+        <a
+          class="btn ghost"
+          href="https://github.com/hopaa20/HopaaCode-UME/discussions/2"
+          target="_blank"
+          rel="noopener"
+          data-i18n="update.link"
+          >Read the update</a
+        >
+      </section>
+
+      <section class="strip wrap" aria-label="Highlights">
+        <div data-i18n="trust.native">Native Win32 + WebView2</div>
+        <div data-i18n="trust.local">Local GGUF inference</div>
+        <div data-i18n="trust.gpu">Optional CUDA / Vulkan</div>
+        <div data-i18n="trust.api">OpenAI-compatible local API</div>
+      </section>
+
+      <section class="section wrap" id="features">
+        <div class="section-head">
+          <h2 data-i18n="features.title">Built as a real desktop app</h2>
+          <p data-i18n="features.sub">
+            Not a browser tab and not a wrapper around someone else's chat. A native shell hosts
+            the interface, starts its own engine on loopback, and stops it when you close the
+            window.
+          </p>
+        </div>
+
+        <div class="cards">
+          <article class="card">
+            <div class="icon">▣</div>
+            <h3 data-i18n="f1.t">Native Windows shell</h3>
+            <p data-i18n="f1.d">
+              ume_shell.exe opens a real window, runs the engine in a job object, and hosts the
+              UI in WebView2. Closing the window shuts the engine down.
+            </p>
+          </article>
+          <article class="card">
+            <div class="icon">◈</div>
+            <h3 data-i18n="f2.t">Real local inference</h3>
+            <p data-i18n="f2.d">
+              Load a GGUF model and generate through llama.cpp with streamed output, measured
+              time-to-first-token and tokens per second.
+            </p>
+          </article>
+          <article class="card">
+            <div class="icon">▤</div>
+            <h3 data-i18n="f3.t">Model library and benchmarks</h3>
+            <p data-i18n="f3.d">
+              Inspect GGUF metadata, manage models, load or unload them, and keep measured
+              benchmarks instead of estimated numbers.
+            </p>
+          </article>
+          <article class="card">
+            <div class="icon">⇄</div>
+            <h3 data-i18n="f4.t">Cloud and hybrid routing</h3>
+            <p data-i18n="f4.d">
+              OpenAI-compatible and Anthropic adapters with DPAPI-stored keys. Fetch the
+              provider's model list, pick a default, and route local or cloud deliberately.
+            </p>
+          </article>
+          <article class="card">
+            <div class="icon">✦</div>
+            <h3 data-i18n="f5.t">Agents and multi-model runs</h3>
+            <p data-i18n="f5.d">
+              A bounded tool-use agent workspace and planner → worker → critic pipelines with
+              persisted run history and honest partial results.
+            </p>
+          </article>
+          <article class="card">
+            <div class="icon">⛭</div>
+            <h3 data-i18n="f6.t">Plugins, API and updates</h3>
+            <p data-i18n="f6.d">
+              Out-of-process plugins with a hard timeout, an authenticated local API, and update
+              checks with SHA-256 verified downloads that never auto-install.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section wrap split" id="screens">
+        <div>
+          <h2 data-i18n="shot.title">Everything in one window</h2>
+          <p data-i18n="shot.sub">
+            Fifteen sections cover chat, models, runtime, providers, agents, orchestration,
+            plugins, hardware, performance and settings. English and Arabic, light and dark.
+          </p>
+          <ul class="checks">
+            <li data-i18n="shot.b1">Authenticated loopback API, no external service required</li>
+            <li data-i18n="shot.b2">SQLite history for models, conversations and benchmarks</li>
+            <li data-i18n="shot.b3">Per-provider health checks with explicit failure states</li>
+            <li data-i18n="shot.b4">GPU backends detected, verified and labelled honestly</li>
+          </ul>
+        </div>
+        <figure class="figure">
+          <img
+            src="assets/screenshot.png"
+            alt="Command Center of HopaaCode UME"
+            width="1280"
+            height="860"
+            loading="lazy"
+          />
+          <figcaption data-i18n="shot.caption">
+            The Command Center shows the live state of the engine, hardware and models.
+          </figcaption>
+        </figure>
+      </section>
+
+      <section class="section wrap" id="downloads">
+        <div class="section-head">
+          <h2 data-i18n="dl.title">Download HopaaCode UME</h2>
+          <p data-i18n="dl.sub">
+            Version 0.1.0 for Windows 10 (1809+) and Windows 11, x64. The base installer is
+            CPU-only; GPU acceleration is a separate optional pack.
+          </p>
+        </div>
+
+        <div class="downloads">
+          <article class="dl-card featured">
+            <div class="dl-tag" data-i18n="dl.recommended">Recommended</div>
+            <h3 data-i18n="dl.installer">Windows installer</h3>
+            <p data-i18n="dl.installerDesc">
+              Per-user NSIS installer with shortcuts, docs and the bundled sample plugin. No
+              administrator rights required.
+            </p>
+            <div class="meta"><span>12.7 MB</span><span>0.1.0</span></div>
+            <a
+              class="btn primary"
+              href="https://github.com/hopaa20/HopaaCode-UME/releases/latest/download/HopaaCode_UME_Setup_x64.exe"
+              ><span data-i18n="dl.download">Download</span> .exe</a
+            >
+            <code class="hash">bc9ae1cb…0eb4d53d</code>
+          </article>
+
+          <article class="dl-card">
+            <h3 data-i18n="dl.portable">Portable edition</h3>
+            <p data-i18n="dl.portableDesc">
+              Self-contained ZIP that keeps settings and models in a data folder beside the
+              executable and writes nothing to AppData or the registry.
+            </p>
+            <div class="meta"><span>23.5 MB</span><span>0.1.0</span></div>
+            <a
+              class="btn ghost"
+              href="https://github.com/hopaa20/HopaaCode-UME/releases/latest/download/HopaaCode_UME_Portable_x64.zip"
+              ><span data-i18n="dl.download">Download</span> .zip</a
+            >
+            <code class="hash">51ace145…0fb0be1e</code>
+          </article>
+
+          <article class="dl-card">
+            <h3 data-i18n="dl.gpu">GPU Pack</h3>
+            <p data-i18n="dl.gpuDesc">
+              Optional CUDA 12.4 and Vulkan backends, installed separately over the base app.
+              Requires a supported GPU and disk space.
+            </p>
+            <div class="meta"><span>353.6 MB</span><span>0.1.0</span></div>
+            <a
+              class="btn ghost"
+              href="https://github.com/hopaa20/HopaaCode-UME/releases/latest/download/HopaaCode_UME_GPU_Setup_x64.exe"
+              ><span data-i18n="dl.download">Download</span> GPU Pack</a
+            >
+            <code class="hash">d585d893…725df35b</code>
+          </article>
+        </div>
+
+        <div class="notice">
+          <strong data-i18n="dl.warningTitle">Unsigned build.</strong>
+          <span data-i18n="dl.warning">
+            SmartScreen may warn. Verify every file against the published SHA-256 list before
+            running it.
+          </span>
+          <a
+            href="https://github.com/hopaa20/HopaaCode-UME/releases/latest/download/HopaaCode_UME_SHA256SUMS.txt"
+            data-i18n="dl.checksums"
+            >SHA-256 checksums</a
+          >
+          ·
+          <a
+            href="https://github.com/hopaa20/HopaaCode-UME/releases/latest/download/HopaaCode_UME_Release_Notes.pdf"
+            data-i18n="dl.notes"
+            >Release notes (PDF)</a
+          >
+        </div>
+
+        <div class="requirements">
+          <h3 data-i18n="req.title">Requirements</h3>
+          <div class="req-grid">
+            <div><b data-i18n="req.osLabel">OS</b><span data-i18n="req.os">Windows 10 1809+ or Windows 11, x64</span></div>
+            <div><b data-i18n="req.webviewLabel">Runtime</b><span data-i18n="req.webview">Microsoft Edge WebView2 Evergreen (included in Windows 11)</span></div>
+            <div><b data-i18n="req.ramLabel">Memory</b><span data-i18n="req.ram">8 GB minimum, 16 GB recommended</span></div>
+            <div><b data-i18n="req.diskLabel">Disk</b><span data-i18n="req.disk">About 250 MB for the app, plus space for your models</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section wrap" id="membership">
+        <div class="member">
+          <div>
+            <h2 data-i18n="members.title">Join the HopaaCode community</h2>
+            <p data-i18n="members.sub">
+              Membership is handled through GitHub, so there is no separate password to store and
+              no imitation login. Open a membership request, and the maintainer approves it.
+            </p>
+            <ul class="checks">
+              <li data-i18n="members.b1">Release announcements and early build access</li>
+              <li data-i18n="members.b2">Vote on the roadmap and report issues directly</li>
+              <li data-i18n="members.b3">A real admin review, not an automated fake account</li>
+            </ul>
+            <div class="cta-row">
+              <a
+                class="btn primary"
+                href="https://github.com/hopaa20/HopaaCode-UME/issues/new?template=membership.yml"
+                target="_blank"
+                rel="noopener"
+                data-i18n="members.join"
+                >Request membership</a
+              >
+              <a
+                class="btn ghost"
+                href="https://github.com/hopaa20/HopaaCode-UME/issues"
+                target="_blank"
+                rel="noopener"
+                data-i18n="members.browse"
+                >Browse issues</a
+              >
+              <a
+                class="btn ghost"
+                href="https://github.com/hopaa20/HopaaCode-UME/discussions"
+                target="_blank"
+                rel="noopener"
+                data-i18n="members.forum"
+                >Community forum</a
+              >
+            </div>
+            <p class="fine" id="memberCount" data-i18n="members.count">
+              Member badges are shown on approved requests.
+            </p>
+          </div>
+          <div class="member-card">
+            <img src="assets/icon.png" alt="" width="72" height="72" />
+            <h3>HopaaCode UME</h3>
+            <p data-i18n="members.card">
+              One account, handled by GitHub. Your credentials never touch this site.
+            </p>
+            <a
+              class="fine"
+              href="admin.html"
+              data-i18n="members.admin"
+              >Admin console (GitHub sign-in required)</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="section wrap" id="honest">
+        <div class="honest">
+          <h2 data-i18n="honest.title">What this release does not claim</h2>
+          <ul>
+            <li data-i18n="honest.b1">DirectML is not implemented; the app reports it as unavailable.</li>
+            <li data-i18n="honest.b2">Cloud adapters are verified against a local mock, not a live paid provider call.</li>
+            <li data-i18n="honest.b3">The installers are unsigned; code signing is still pending a certificate.</li>
+            <li data-i18n="honest.b4">Plugins are process-isolated with a timeout, not OS-sandboxed or signature-verified.</li>
+            <li data-i18n="honest.b5">Clean-VM installation validation has not been performed yet.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section wrap" id="faq">
+        <div class="section-head">
+          <h2 data-i18n="faq.title">Questions</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary data-i18n="q1.q">Is this a real Windows application?</summary>
+            <p data-i18n="q1.a">
+              Yes. ume_shell.exe is a native Win32 host that opens its own window and hosts the
+              interface in WebView2. It does not open a browser tab.
+            </p>
+          </details>
+          <details>
+            <summary data-i18n="q2.q">Does it work offline?</summary>
+            <p data-i18n="q2.a">
+              Local models run entirely on your machine. The cloud features are optional and only
+              activate when you add a provider and a key.
+            </p>
+          </details>
+          <details>
+            <summary data-i18n="q3.q">Why does Windows warn about the installer?</summary>
+            <p data-i18n="q3.a">
+              The build is not code-signed. Check the SHA-256 digest published with the release.
+              Do not run a file whose hash does not match.
+            </p>
+          </details>
+          <details>
+            <summary data-i18n="q4.q">Where is the source code?</summary>
+            <p data-i18n="q4.a">
+              The source is kept private. Published binaries are complete, self-contained builds;
+              this site never pretends to offer source that is not there.
+            </p>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div>
+          <div class="brand footer-brand">
+            <img src="assets/icon.png" alt="" width="28" height="28" />
+            <span class="brand-text"><strong>HOPAACODE</strong><small>UME</small></span>
+          </div>
+          <p class="fine" data-i18n="footer.tagline">
+            ONE ENGINE. EVERY MODEL. UNLIMITED POSSIBILITIES.
+          </p>
+          <p class="fine" data-i18n="footer.rights">
+            © 2026 HopaaCode. All rights reserved. HopaaCode UME is proprietary software.
+          </p>
+        </div>
+        <div class="footer-links">
+          <a href="#downloads" data-i18n="nav.downloads">Downloads</a>
+          <a href="#membership" data-i18n="nav.membership">Membership</a>
+          <a href="https://github.com/hopaa20/HopaaCode-UME" target="_blank" rel="noopener"
+            >GitHub</a
+          >
+          <a href="admin.html" data-i18n="footer.admin">Admin</a>
+          <a
+            href="https://twitter.com/intent/tweet?text=HopaaCode%20UME%20%E2%80%94%20a%20native%20Windows%20app%20for%20local%20and%20cloud%20AI.&url=https%3A%2F%2Fhopaa20.github.io%2FHopaaCode-UME%2F"
+            target="_blank"
+            rel="noopener"
+            >X</a
+          >
+          <a
+            href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fhopaa20.github.io%2FHopaaCode-UME%2F"
+            target="_blank"
+            rel="noopener"
+            >Facebook</a
+          >
+          <a
+            href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhopaa20.github.io%2FHopaaCode-UME%2F"
+            target="_blank"
+            rel="noopener"
+            >LinkedIn</a
+          >
+          <a
+            href="https://wa.me/?text=HopaaCode%20UME%20%E2%80%94%20native%20Windows%20app%20for%20local%20and%20cloud%20AI%3A%20https%3A%2F%2Fhopaa20.github.io%2FHopaaCode-UME%2F"
+            target="_blank"
+            rel="noopener"
+            >WhatsApp</a
+          >
+          <a
+            href="https://www.facebook.com/share/1AH7px8mXe/"
+            target="_blank"
+            rel="noopener"
+            data-i18n="footer.contact"
+            >Contact</a
+          >
+        </div>
+      </div>
+      <div class="wrap fine footer-note" data-i18n="footer.note">
+        Model names and trademarks belong to their respective owners. HopaaCode UME is not
+        affiliated with model vendors.
+      </div>
+    </footer>
+
+    <script src="assets/app.js"></script>
+  </body>
+</html>

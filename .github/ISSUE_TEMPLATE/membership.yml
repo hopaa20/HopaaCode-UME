@@ -1,0 +1,47 @@
+name: Membership request
+description: Request membership in the HopaaCode UME community
+title: "[member] "
+labels: ["membership"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for your interest in HopaaCode UME. Membership is free and reviewed by the
+        maintainer. Do not include passwords, API keys or any secret here.
+  - type: input
+    id: display
+    attributes:
+      label: Display name
+      description: How should we address you in the community?
+      placeholder: Your name or handle
+    validations:
+      required: true
+  - type: dropdown
+    id: interest
+    attributes:
+      label: Primary interest
+      options:
+        - Local inference on my own hardware
+        - Cloud providers and routing
+        - Agents and automation
+        - Plugins and integrations
+        - Testing and feedback
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: usecase
+    attributes:
+      label: How do you plan to use HopaaCode UME?
+      placeholder: A short description of your hardware, models and workflow.
+    validations:
+      required: true
+  - type: checkboxes
+    id: agree
+    attributes:
+      label: Agreement
+      options:
+        - label: I will follow the project's respectful-conduct rules and will not post secrets.
+          required: true
+        - label: I understand the builds are unsigned and that I must verify SHA-256 digests.
+          required: true

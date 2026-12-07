@@ -1,0 +1,417 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R] /Count 4 >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 3368 >>
+stream
+BT
+/F1 9.5 Tf
+12.5 TL
+54 748 Td
+(HopaaCode UME 0.1.0 ??" Release Notes) Tj
+T*
+() Tj
+T*
+(Universal Model Engine) Tj
+T*
+() Tj
+T*
+(ONE ENGINE. EVERY MODEL. UNLIMITED POSSIBILITIES.) Tj
+T*
+(_Your AI. Your Hardware. Your Control._) Tj
+T*
+() Tj
+T*
+(- Version: 0.1.0) Tj
+T*
+(- Release date: 2026-12-07) Tj
+T*
+(- Platform: Windows 10 \(1809+\) and Windows 11, x64) Tj
+T*
+(- Owner: HopaaCode ??" <https://www.facebook.com/share/1AH7px8mXe/>) Tj
+T*
+() Tj
+T*
+(This is the first packaged Windows release of HopaaCode UME: a genuine, installable) Tj
+T*
+(desktop application that runs GGUF models locally, with a native Win32 + WebView2 window, a) Tj
+T*
+(native engine and an authenticated local API.) Tj
+T*
+() Tj
+T*
+(Highlights) Tj
+T*
+() Tj
+T*
+(- A real Windows application. ume_shell.exe opens a native window, starts its own) Tj
+T*
+(engine on a free loopback port and hosts the interface in WebView2. No browser tab is) Tj
+T*
+(opened,) Tj
+T*
+(and closing the window stops the engine.) Tj
+T*
+(- Real local inference. Load a GGUF and generate through llama.cpp, with streamed output,) Tj
+T*
+(measured time-to-first-token and tokens/second.) Tj
+T*
+(- Optional GPU acceleration. A separate GPU Pack installer adds llama.cpp CUDA 12.4 and) Tj
+T*
+(Vulkan backends. The base install stays CPU-only and remains fully usable without it.) Tj
+T*
+(- Professional installer. Per-user NSIS installer: welcome, license, directory choice,) Tj
+T*
+(desktop and Start Menu shortcuts, finish/launch, and a complete uninstaller that preserves) Tj
+T*
+(your data.) Tj
+T*
+(- Portable edition. A self-contained ZIP that keeps all settings and models in a data\\) Tj
+T*
+(folder beside the executable and writes nothing to %LOCALAPPDATA% or the registry.) Tj
+T*
+(- Self-contained runtime. The Visual C++ 2015-2022 runtime is bundled app-locally, so no) Tj
+T*
+(separate runtime installation is required.) Tj
+T*
+(- Cloud providers. Real OpenAI-compatible and Anthropic adapters with streaming,) Tj
+T*
+(DPAPI-stored keys, connection tests, model discovery \(fetch the provider's model list and) Tj
+T*
+(pick a default\) and provider management in the app.) Tj
+T*
+(- Agents and orchestration. A bounded tool-use agent workspace and planner ??' worker ??') Tj
+T*
+(critic pipelines across local and cloud models, with persisted run history.) Tj
+T*
+(- Plugins. Out-of-process JSON-lines plugins with scan, enable/disable, an invoke tester) Tj
+T*
+(and a hard timeout; a sample plugin ships with the app.) Tj
+T*
+(- Verified updates. Manifest check and SHA-256 verified download. The app never executes) Tj
+T*
+(the downloaded installer.) Tj
+T*
+(- Honest status. DirectML is not implemented and is labelled as such. A GPU backend is) Tj
+T*
+(reported as experimental until a GPU run has actually succeeded on the machine. Cloud) Tj
+T*
+(adapters are verified against a local mock, not claimed as live-tested.) Tj
+T*
+() Tj
+T*
+(Downloads) Tj
+T*
+() Tj
+T*
+(| File | Description | Size |) Tj
+T*
+(| --- | --- | --- |) Tj
+T*
+(| HopaaCode_UME_Setup_x64.exe | Windows installer \(per-user\) | ~12 MB |) Tj
+T*
+(| HopaaCode_UME_GPU_Setup_x64.exe | Optional GPU Pack \(CUDA + Vulkan\) | depends on build |) Tj
+T*
+(| HopaaCode_UME_Portable_x64.zip | Portable edition | ~24 MB |) Tj
+T*
+(| HopaaCode_UME_Source.zip | Buildable source \(no models\) | ~2.9 MB |) Tj
+T*
+(| HopaaCode_UME_SHA256SUMS.txt | SHA-256 digests | ??" |) Tj
+T*
+ET
+
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 2925 >>
+stream
+BT
+/F1 9.5 Tf
+12.5 TL
+54 748 Td
+(| HopaaCode_UME_Release_Notes.pdf | These notes \(PDF\) | ??" |) Tj
+T*
+() Tj
+T*
+(Installation) Tj
+T*
+() Tj
+T*
+(1. Run HopaaCode_UME_Setup_x64.exe.) Tj
+T*
+(2. Accept the license, choose a directory \(spaces supported\), optionally add a desktop) Tj
+T*
+(shortcut.) Tj
+T*
+(3. Finish and launch. The desktop app starts its engine and shows the interface in its) Tj
+T*
+(window.) Tj
+T*
+() Tj
+T*
+(No administrator rights are required. Data is stored in %LOCALAPPDATA%\\HopaaCode\\UME and is) Tj
+T*
+(kept on upgrade and uninstall \(silent uninstall always keeps it\).) Tj
+T*
+() Tj
+T*
+(Optional GPU Pack) Tj
+T*
+() Tj
+T*
+(Install the base application first, then run HopaaCode_UME_GPU_Setup_x64.exe. It adds) Tj
+T*
+(ggml-cuda.dll, ggml-vulkan.dll and the CUDA runtime DLLs to the existing installation and) Tj
+T*
+(registers its own uninstaller. Removing the pack restores the CPU-only setup and leaves) Tj
+T*
+(models) Tj
+T*
+(and settings untouched. A current graphics driver is required; no CUDA toolkit is needed.) Tj
+T*
+() Tj
+T*
+(Portable use) Tj
+T*
+() Tj
+T*
+(1. Extract HopaaCode_UME_Portable_x64.zip anywhere writable.) Tj
+T*
+(2. Run ume_shell.exe or double-click Start HopaaCode UME.cmd.) Tj
+T*
+(3. All state is written to data\\ next to the executable. Delete the folder to uninstall.) Tj
+T*
+() Tj
+T*
+(First steps) Tj
+T*
+() Tj
+T*
+(1. Open Model Library and use Browse... or Scan folder... native pickers to add a) Tj
+T*
+(.gguf model.) Tj
+T*
+(2. Open AI Chat and generate.) Tj
+T*
+(3. Optionally open Provider Manager to add a cloud provider, Agent Workspace or) Tj
+T*
+(Multi-Model Workspace to run a tool loop or pipeline, and Plugin Manager to scan the) Tj
+T*
+(bundled sample plugin.) Tj
+T*
+(4. Review Hardware Monitor \(detected vs verified\) and Performance Center \(measured) Tj
+T*
+(benchmarks\).) Tj
+T*
+() Tj
+T*
+(Verified on the reference machine) Tj
+T*
+() Tj
+T*
+(Reference: Intel Core i7-11850H \(8C/16T\), 15.2 GB RAM, NVIDIA RTX A3000 Laptop 6 GB,) Tj
+T*
+(Windows 11 x64.) Tj
+T*
+() Tj
+T*
+(- Native test suite: 295 checks, 0 failures \(cloud, agents, orchestration, plugins and) Tj
+T*
+(updates tested against loopback mocks\).) Tj
+T*
+(- Desktop shell: window "HopaaCode UME" opened, engine child listened on 127.0.0.1:8737, the) Tj
+T*
+(built UI rendered, and the engine exited with the window.) Tj
+T*
+(- SmolLM2-135M-Instruct Q4_K_M on CPU: 112.68 tok/s, TTFT 63 ms \(packaged portable) Tj
+T*
+(build; development build measured 136.8 tok/s\).) Tj
+T*
+(- Same model with the GPU Pack: CUDA offloaded 31/31 layers, 425.04 tok/s, TTFT 133 ms;) Tj
+T*
+(Vulkan offloaded 31/31 layers, 280.75 tok/s, TTFT 4.01 s \(first-run pipeline setup\).) Tj
+T*
+(- Streaming chat: 11 SSE deltas at 123.4 tok/s, TTFT 25.4 ms.) Tj
+T*
+(- Installer: silent install, install-over-existing, path with spaces, uninstall and) Tj
+T*
+(reinstall) Tj
+T*
+(all passed; installed app served /api/health -> HTTP 200.) Tj
+T*
+ET
+
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 2508 >>
+stream
+BT
+/F1 9.5 Tf
+12.5 TL
+54 748 Td
+(- Portable: extracted to a temp folder, served HTTP 200, created data\\, and left) Tj
+T*
+(%LOCALAPPDATA% unchanged.) Tj
+T*
+() Tj
+T*
+(System requirements) Tj
+T*
+() Tj
+T*
+(- Windows 10 version 1809 or later, or Windows 11, 64-bit.) Tj
+T*
+(- x86-64 CPU with SSE4.2 \(AVX2 recommended\).) Tj
+T*
+(- 8 GB RAM minimum, 16 GB recommended.) Tj
+T*
+(- Microsoft Edge WebView2 Runtime for the desktop window \(present on Windows 11 and most) Tj
+T*
+(Windows 10 systems\).) Tj
+T*
+(- ~150 MB disk for the app, plus ~1.4 GB for the optional GPU Pack and space for model) Tj
+T*
+(files.) Tj
+T*
+(- No administrator rights and no separate runtime installation required.) Tj
+T*
+() Tj
+T*
+(Known limitations) Tj
+T*
+() Tj
+T*
+(- GPU acceleration is a separate optional pack; the base installer is CPU-only.) Tj
+T*
+(- Vulkan was verified on the reference NVIDIA GPU; AMD and Intel Vulkan devices are) Tj
+T*
+(untested.) Tj
+T*
+(- DirectML is not implemented.) Tj
+T*
+(- Cloud adapters are verified against a local mock; no live paid provider call was made.) Tj
+T*
+(Kinds) Tj
+T*
+(without an adapter are rejected rather than simulated.) Tj
+T*
+(- Agents expose no shell/network/write tool and have no approval gate; the step budget) Tj
+T*
+(bounds) Tj
+T*
+(every run.) Tj
+T*
+(- Plugins are process-isolated with a timeout, not OS-sandboxed, and are not) Tj
+T*
+(signature-verified.) Tj
+T*
+(- Updates are checked and downloaded with SHA-256 verification but are never installed) Tj
+T*
+(automatically.) Tj
+T*
+(- No TLS; LAN exposure is opt-in and sends the bearer token unencrypted.) Tj
+T*
+(- One active model at a time; concurrent generation returns busy.) Tj
+T*
+(- The installers are unsigned; verify SHA-256 digests before running.) Tj
+T*
+(- Clean-VM install validation was not performed; testing used isolated temp directories.) Tj
+T*
+() Tj
+T*
+(Integrity) Tj
+T*
+() Tj
+T*
+(Verify downloads before use, for example:) Tj
+T*
+() Tj
+T*
+(`powershell) Tj
+T*
+(Get-FileHash .\\HopaaCode_UME_Setup_x64.exe -Algorithm SHA256) Tj
+T*
+(`) Tj
+T*
+() Tj
+T*
+(Compare against HopaaCode_UME_SHA256SUMS.txt. A mismatch means the file is not the released) Tj
+T*
+(artifact.) Tj
+T*
+() Tj
+T*
+(License and ownership) Tj
+T*
+() Tj
+T*
+(Proprietary. Copyright ?\(c\) 2026 HopaaCode. All rights reserved. See LICENSE,) Tj
+T*
+(PROPRIETARY_LICENSE.txt and THIRD_PARTY_NOTICES.txt. Third-party components remain under) Tj
+T*
+(their own licenses.) Tj
+T*
+() Tj
+T*
+(Contact) Tj
+T*
+() Tj
+T*
+(<https://www.facebook.com/share/1AH7px8mXe/>) Tj
+T*
+ET
+
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 44 >>
+stream
+BT
+/F1 9.5 Tf
+12.5 TL
+54 748 Td
+() Tj
+T*
+ET
+
+endstream
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000009 00000 n 
+0000000155 00000 n 
+0000000058 00000 n 
+0000000231 00000 n 
+0000000357 00000 n 
+0000003777 00000 n 
+0000003903 00000 n 
+0000006880 00000 n 
+0000007006 00000 n 
+0000009566 00000 n 
+0000009694 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+9789
+%%EOF

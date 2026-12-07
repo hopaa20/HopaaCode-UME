@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Admin — HopaaCode UME</title>
+    <link rel="icon" href="assets/icon.png" />
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body class="admin-page">
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="index.html">
+          <img src="assets/icon.png" alt="" width="36" height="36" />
+          <span class="brand-text"><strong>HOPAACODE</strong><small>UME</small></span>
+        </a>
+        <div class="header-actions" style="margin-inline-start: auto">
+          <button class="lang" id="langToggle" type="button">
+            <span data-i18n="lang.other">العربية</span>
+          </button>
+          <a class="btn ghost small" href="index.html" data-i18n="admin.back">Back to site</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="wrap admin-main">
+      <div class="pill"><span class="dot"></span><span>OWNER · GITHUB</span></div>
+      <h1 data-i18n="admin.title">Admin console</h1>
+      <p class="lede" data-i18n="admin.sub">
+        A single control center for the owner. Every action opens GitHub and requires the owner's
+        GitHub session — this page stores no credentials and grants nothing by itself.
+      </p>
+
+      <div class="notice admin-notice">
+        <strong>!</strong>
+        <span data-i18n="admin.notice">
+          Honest design: there is no separate admin password or client-side gate. Access is
+          enforced by GitHub.
+        </span>
+      </div>
+
+      <div class="admin-grid">
+        <a
+          class="admin-card"
+          href="https://github.com/hopaa20/HopaaCode-UME/settings"
+          target="_blank"
+          rel="noopener"
+        >
+          <h3 data-i18n="admin.repo">Repository settings</h3>
+          <p data-i18n="admin.repoD">Rename, description, topics and visibility.</p>
+          <span class="admin-open" data-i18n="admin.open">Open on GitHub</span>
+        </a>
+        <a
+          class="admin-card"
+          href="https://github.com/hopaa20/HopaaCode-UME/issues"
+          target="_blank"
+          rel="noopener"
+        >
+          <h3 data-i18n="admin.issues">Membership requests</h3>
+          <p data-i18n="admin.issuesD">Approve applications, apply the member label and reply.</p>
+          <span class="admin-open" data-i18n="admin.open">Open on GitHub</span>
+        </a>
+        <a
+          class="admin-card"
+          href="https://github.com/hopaa20/HopaaCode-UME/discussions"
+          target="_blank"
+          rel="noopener"
+        >
+          <h3 data-i18n="admin.forum">Community forum</h3>
+          <p data-i18n="admin.forumD">Post announcements and moderate discussions.</p>
+          <span class="admin-open" data-i18n="admin.open">Open on GitHub</span>
+        </a>
+        <a
+          class="admin-card"
+          href="https://github.com/hopaa20/HopaaCode-UME/releases"
+          target="_blank"
+          rel="noopener"
+        >
+          <h3 data-i18n="admin.releases">Releases and downloads</h3>
+          <p data-i18n="admin.releasesD">Upload installers, checksums and release notes.</p>
+          <span class="admin-open" data-i18n="admin.open">Open on GitHub</span>
+        </a>
+        <a
+          class="admin-card"
+          href="https://github.com/hopaa20/HopaaCode-UME/discussions/2"
+          target="_blank"
+          rel="noopener"
+        >
+          <h3 data-i18n="admin.update">Latest update</h3>
+          <p data-i18n="admin.updateD">Cloud chat fix — bilingual post with the re-download note.</p>
+          <span class="admin-open" data-i18n="admin.open">Open on GitHub</span>
+        </a>
+        <a
+          class="admin-card"
+          href="https://github.com/hopaa20/HopaaCode-UME/actions"
+          target="_blank"
+          rel="noopener"
+        >
+          <h3 data-i18n="admin.actions">Build and deploy runs</h3>
+          <p data-i18n="admin.actionsD">Check the Pages deployment and workflow status.</p>
+          <span class="admin-open" data-i18n="admin.open">Open on GitHub</span>
+        </a>
+        <a
+          class="admin-card"
+          href="https://github.com/hopaa20/HopaaCode-UME/settings/pages"
+          target="_blank"
+          rel="noopener"
+        >
+          <h3 data-i18n="admin.pages">Pages settings</h3>
+          <p data-i18n="admin.pagesD">Change the published branch or custom domain.</p>
+          <span class="admin-open" data-i18n="admin.open">Open on GitHub</span>
+        </a>
+        <a
+          class="admin-card"
+          href="https://github.com/hopaa20/HopaaCode-UME-Source"
+          target="_blank"
+          rel="noopener"
+        >
+          <h3 data-i18n="admin.source">Private source repository</h3>
+          <p data-i18n="admin.sourceD">Owner-only source, tests and release scripts.</p>
+          <span class="admin-open" data-i18n="admin.open">Open on GitHub</span>
+        </a>
+      </div>
+    </main>
+
+    <script src="assets/app.js"></script>
+  </body>
+</html>
