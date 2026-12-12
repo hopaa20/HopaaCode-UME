@@ -6,7 +6,7 @@
     <title>HopaaCode UME — Universal Model Engine for Windows</title>
     <meta
       name="description"
-      content="HopaaCode UME is a native Windows desktop app for running GGUF models locally, with optional CUDA/Vulkan acceleration, cloud providers, agents, plugins and an OpenAI-compatible local API."
+      content="HopaaCode UME is a native Windows desktop app for running GGUF models locally, with CPU, CUDA 12.4 and Vulkan backends in one All-in-One installer, plus cloud providers, permissioned agents, GodMode, MCP, reverse-engineering toolchains and an OpenAI-compatible local API."
     />
     <meta name="theme-color" content="#070a12" />
     <meta property="og:title" content="HopaaCode UME — Universal Model Engine" />
@@ -43,7 +43,7 @@
         "applicationCategory": "DeveloperApplication",
         "operatingSystem": "Windows 10, Windows 11",
         "softwareVersion": "0.4.0",
-        "description": "A native Windows desktop app for running GGUF models locally, with optional cloud providers, agents, plugins and an OpenAI-compatible local API.",
+        "description": "A native Windows desktop app for running GGUF models locally, with an All-in-One CPU/CUDA/Vulkan installer, optional cloud providers, permissioned agents, GodMode, MCP and an OpenAI-compatible local API.",
         "url": "https://hopaa20.github.io/HopaaCode-UME/",
         "downloadUrl": "https://github.com/hopaa20/HopaaCode-UME/releases/latest",
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
@@ -229,7 +229,9 @@
             <p data-i18n="f5.d">
               A tool registry with read/write roots, shell and network allow-lists, and an
               interactive approval gate. Approve once, for the run, always, or deny — enforced
-              by the engine and written to the audit log.
+              by the engine and written to the audit log. Agent chat runs the tool loop in the
+              main chat window, and the optional GodMode filter races several configured
+              models and returns the best answer.
             </p>
           </article>
           <article class="card">
@@ -238,7 +240,9 @@
             <p data-i18n="f6.d">
               Inspect PE/ELF/Mach-O files, read strings, disassemble x86/x64 and patch with
               mandatory backups and undo. Connect MCP servers or serve the engine over MCP.
-              Plugins, an authenticated API and verified updates remain.
+              0.4.0 also detects, tests and launches Ghidra, the APK toolchain (apktool/Egyca)
+              and ILSpy from the workbench and the agent. Plugins, an authenticated API and
+              verified updates remain.
             </p>
           </article>
         </div>
@@ -341,7 +345,7 @@
           <div class="req-grid">
             <div><b data-i18n="req.osLabel">OS</b><span data-i18n="req.os">Windows 10 1809+ or Windows 11, x64</span></div>
             <div><b data-i18n="req.webviewLabel">Runtime</b><span data-i18n="req.webview">Microsoft Edge WebView2 Evergreen (included in Windows 11)</span></div>
-            <div><b data-i18n="req.ramLabel">Memory</b><span data-i18n="req.ram">8 GB minimum, 16 GB recommended</span></div>
+            <div><b data-i18n="req.ramLabel">Memory</b><span data-i18n="req.ram">Depends on the model — UME estimates memory before loading</span></div>
             <div><b data-i18n="req.diskLabel">Disk</b><span data-i18n="req.disk">366 MB All-in-One installer, plus space for your models</span></div>
           </div>
         </div>
@@ -412,7 +416,7 @@
           <ul>
             <li data-i18n="honest.b1">DirectML is not implemented; the app reports it as unavailable.</li>
             <li data-i18n="honest.b2">Cloud adapters are verified against a local mock, not a live paid provider call.</li>
-            <li data-i18n="honest.b3">The installers are unsigned; code signing is still pending a certificate.</li>
+            <li data-i18n="honest.b3">The installer is unsigned; code signing is still pending a certificate.</li>
             <li data-i18n="honest.b4">Plugins are process-isolated with a timeout, not OS-sandboxed or signature-verified.</li>
             <li data-i18n="honest.b5">Clean-VM installation validation has not been performed yet.</li>
           </ul>
@@ -448,8 +452,9 @@
           <details>
             <summary data-i18n="q4.q">Where is the source code?</summary>
             <p data-i18n="q4.a">
-              The source is kept private. Published binaries are complete, self-contained builds;
-              this site never pretends to offer source that is not there.
+              A source archive (HopaaCode_UME_Source.zip, 228 files) is attached to release
+              v0.4.0 so you can inspect and build it. The software remains proprietary — see
+              the LICENSE. No model weights are included.
             </p>
           </details>
         </div>

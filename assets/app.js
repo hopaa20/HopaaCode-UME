@@ -50,10 +50,10 @@
         "OpenAI-compatible and Anthropic adapters with DPAPI-stored keys. Chat has a model-source selector: pick a configured provider, fetch its live model list, and route the request explicitly.",
       "f5.t": "Permissioned agents",
       "f5.d":
-        "A tool registry with read/write roots, shell and network allow-lists, and an interactive approval gate. Approve once, for the run, always, or deny — enforced by the engine and written to the audit log.",
+        "A tool registry with read/write roots, shell and network allow-lists, and an interactive approval gate. Approve once, for the run, always, or deny — enforced by the engine and written to the audit log. Agent chat runs the tool loop in the main chat window, and the optional GodMode filter races several configured models and returns the best answer.",
       "f6.t": "Reverse engineering, MCP and plugins",
       "f6.d":
-        "Inspect PE/ELF/Mach-O files, read strings, disassemble x86/x64 and patch with mandatory backups and undo. Connect MCP servers or serve the engine over MCP. Plugins, an authenticated API and verified updates remain.",
+        "Inspect PE/ELF/Mach-O files, read strings, disassemble x86/x64 and patch with mandatory backups and undo. Connect MCP servers or serve the engine over MCP. 0.4.0 also detects, tests and launches Ghidra, the APK toolchain (apktool/Egyca) and ILSpy from the workbench and the agent. Plugins, an authenticated API and verified updates remain.",
 
       "shot.title": "Everything in one window",
       "shot.sub":
@@ -90,7 +90,7 @@
       "req.webviewLabel": "Runtime",
       "req.webview": "Microsoft Edge WebView2 Evergreen (included in Windows 11)",
       "req.ramLabel": "Memory",
-      "req.ram": "8 GB minimum, 16 GB recommended",
+      "req.ram": "Depends on the model — UME estimates memory before loading",
       "req.diskLabel": "Disk",
       "req.disk": "366 MB All-in-One installer, plus space for your models",
 
@@ -113,7 +113,7 @@
       "honest.b1": "DirectML is not implemented; the app reports it as unavailable.",
       "honest.b2":
         "Cloud adapters are verified against a local mock, not a live paid provider call.",
-      "honest.b3": "The installers are unsigned; code signing is still pending a certificate.",
+      "honest.b3": "The installer is unsigned; code signing is still pending a certificate.",
       "honest.b4":
         "Plugins are process-isolated with a timeout, not OS-sandboxed or signature-verified.",
       "honest.b5": "Clean-VM installation validation has not been performed yet.",
@@ -130,7 +130,7 @@
         "The build is not code-signed. Check the SHA-256 digest published with the release. Do not run a file whose hash does not match.",
       "q4.q": "Where is the source code?",
       "q4.a":
-        "The source is kept private. Published binaries are complete, self-contained builds; this site never pretends to offer source that is not there.",
+        "A source archive (HopaaCode_UME_Source.zip, 228 files) is attached to release v0.4.0 so you can inspect and build it. The software remains proprietary — see the LICENSE. No model weights are included.",
 
       "footer.tagline": "ONE ENGINE. EVERY MODEL. UNLIMITED POSSIBILITIES.",
       "footer.rights":
@@ -153,9 +153,9 @@
       "admin.forum": "Community forum",
       "admin.forumD": "Post announcements and moderate discussions.",
       "admin.releases": "Releases and downloads",
-      "admin.releasesD": "Upload installers, checksums and release notes.",
+      "admin.releasesD": "Current release: v0.4.0 with checksums and release notes.",
       "admin.update": "Latest update",
-      "admin.updateD": "Cloud chat fix — bilingual post with the re-download note.",
+      "admin.updateD": "Release v0.4.0 — All-in-One installer, agent chat, GodMode and external toolchains (Ghidra / APK / ILSpy).",
       "admin.actions": "Build and deploy runs",
       "admin.actionsD": "Check the Pages deployment and workflow status.",
       "admin.pages": "Pages settings",
@@ -212,10 +212,10 @@
         "محوّلات متوافقة مع OpenAI وAnthropic بمفاتيح محفوظة عبر DPAPI. في الدردشة مبدّل لمصدر النموذج: اختر مزوّدًا مُعدًّا، واجلب قائمة موديلاته الحقيقية، ووجّه الطلب صراحةً.",
       "f5.t": "وكلاء بأذونات",
       "f5.d":
-        "سجل أدوات بمسارات قراءة وكتابة، وقوائم سماح للطرفية والشبكة، وبوابة موافقة تفاعلية. اسمح مرة واحدة أو للجلسة أو دائماً، أو ارفض — يفرضها المحرّك وتُسجَّل في سجل التدقيق.",
+        "سجل أدوات بمسارات قراءة وكتابة، وقوائم سماح للطرفية والشبكة، وبوابة موافقة تفاعلية. اسمح مرة واحدة أو للجلسة أو دائماً، أو ارفض — يفرضها المحرّك وتُسجَّل في سجل التدقيق. محادثة الوكيل تشغّل حلقة الأدوات داخل نافذة الشات الرئيسية، وفلتر GodMode الاختياري يُسابق عدة موديلات مُعدّة ويُعيد أفضل إجابة.",
       "f6.t": "هندسة عكسية وMCP وإضافات",
       "f6.d":
-        "افحص ملفات PE/ELF/Mach-O، واقرأ النصوص، وفكّك شيفرة x86/x64، ورقّع بنسخ احتياطية إلزامية وتراجع. اتصل بخوادم MCP أو قدّم المحرّك عبر MCP. تبقى الإضافات وAPI الموثّق والتحديثات المتحققة.",
+        "افحص ملفات PE/ELF/Mach-O، واقرأ النصوص، وفكّك شيفرة x86/x64، ورقّع بنسخ احتياطية إلزامية وتراجع. اتصل بخوادم MCP أو قدّم المحرّك عبر MCP. وفي 0.4.0 تكشف ورشة الهندسة العكسية والوكيل سلاسل Ghidra وحزمة APK ‏(apktool/Egyca) وILSpy وتختبرها وتشغّلها. تبقى الإضافات وAPI الموثّق والتحديثات المتحققة.",
 
       "shot.title": "كل شيء في نافذة واحدة",
       "shot.sub":
@@ -252,7 +252,7 @@
       "req.webviewLabel": "وقت التشغيل",
       "req.webview": "Microsoft Edge WebView2 Evergreen (مضمّن في ويندوز 11)",
       "req.ramLabel": "الذاكرة",
-      "req.ram": "8 جيجابايت كحد أدنى، ويُفضّل 16",
+      "req.ram": "يعتمد على الموديل — يقدّر UME استهلاك الذاكرة قبل التحميل",
       "req.diskLabel": "القرص",
       "req.disk": "مثبّت All-in-One بحجم 366 ميجابايت، إضافة لمساحة الموديلات",
 
@@ -274,7 +274,7 @@
       "honest.title": "ما لا تدّعيه هذه النسخة",
       "honest.b1": "DirectML غير منفّذ؛ يعرضه التطبيق كغير متاح.",
       "honest.b2": "محوّلات السحابة مُتحقَّق منها مقابل mock محلي، لا اتصال مدفوع حقيقي.",
-      "honest.b3": "المثبّتات غير موقّعة؛ توقيع الكود ينتظر شهادة.",
+      "honest.b3": "المثبّت غير موقّع؛ توقيع الكود ينتظر شهادة.",
       "honest.b4": "الإضافات معزولة كعملية بمهلة، لا sandbox نظام ولا تحقق توقيع.",
       "honest.b5": "لم يُجرَ التحقق من التثبيت على جهاز VM نظيف بعد.",
 
@@ -290,7 +290,7 @@
         "البناء غير موقّع. تحقق من بصمة SHA-256 المنشورة مع الإصدار. لا تشغّل ملفًا لا تطابق بصمته.",
       "q4.q": "أين الكود المصدري؟",
       "q4.a":
-        "الكود محفوظ بشكل خاص. الملفات المنشورة بناءات كاملة مكتفية ذاتيًا؛ والموقع لا يدّعي توفير كود غير موجود.",
+        "أرشيف سورس ‏(HopaaCode_UME_Source.zip — 228 ملف) مرفق مع الإصدار 0.4.0 للمراجعة والبناء. يبقى البرنامج احتكاريًا — راجع LICENSE. لا تُرفق أوزان موديلات.",
 
       "footer.tagline": "محرّك واحد. كل الموديلات. إمكانيات بلا حدود.",
       "footer.rights":
@@ -313,9 +313,9 @@
       "admin.forum": "منتدى المجتمع",
       "admin.forumD": "نشر الإعلانات وإدارة النقاشات.",
       "admin.releases": "الإصدارات والتحميلات",
-      "admin.releasesD": "رفع المثبّتات والبصمات وملاحظات الإصدار.",
+      "admin.releasesD": "الإصدار الحالي: 0.4.0 مع البصمات وملاحظات الإصدار.",
       "admin.update": "آخر تحديث",
-      "admin.updateD": "إصلاح الدردشة السحابية — منشور ثنائي اللغة مع تنبيه إعادة التنزيل.",
+      "admin.updateD": "الإصدار 0.4.0 — مثبّت All-in-One ومحادثة وكيل وGodMode وسلاسل أدوات خارجية (Ghidra / APK / ILSpy).",
       "admin.actions": "تشغيل البناء والنشر",
       "admin.actionsD": "متابعة نشر Pages وحالة سير العمل.",
       "admin.pages": "إعدادات Pages",

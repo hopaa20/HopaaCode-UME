@@ -63,8 +63,7 @@ the maintainer reviews it and applies the `member` label. There is no separate p
 no imitation login. The site shows the real count of approved requests.
 
 Discussion happens in the [community forum](https://github.com/hopaa20/HopaaCode-UME/discussions)
-(Announcements, General, Ideas, Q&A, Polls, Show and tell). The 0.1.0 announcement is posted
-there in Arabic and English.
+(Announcements, General, Ideas, Q&A, Polls, Show and tell).
 
 ## Admin
 
@@ -74,8 +73,10 @@ page itself stores no credentials and grants nothing.
 
 ## Source code
 
-The source is kept private. Published binaries are complete, self-contained builds. This
-repository hosts the public site, documentation and release downloads only.
+The full source repository is private (owner-only). A source archive
+(`HopaaCode_UME_Source.zip`) is attached to the release for inspection and building under the
+proprietary license; no model weights are included. This repository hosts the public site,
+documentation and release downloads.
 
 ## License
 
