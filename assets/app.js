@@ -64,6 +64,10 @@
       "shot.b4": "GPU backends detected, verified and labelled honestly",
       "shot.caption": "The Command Center shows the live state of the engine, hardware and models.",
 
+      "watch.title": "Watch UME in action",
+      "watch.sub":
+        "A real tour inside the app — agent tool loop, hardware detection, reverse-engineering toolchains, MCP and the Arabic interface.",
+
       "dl.title": "Download HopaaCode UME",
       "dl.sub":
         "Version 0.4.0 for Windows 10 (1809+) and Windows 11, x64. One All-in-One installer includes the CPU, CUDA 12.4 and Vulkan backends. Model weights are not bundled — bring your own GGUF files.",
@@ -226,6 +230,10 @@
       "shot.b3": "فحص صحة لكل مزوّد مع حالات فشل واضحة",
       "shot.b4": "خلفيات GPU تُكتشف وتُتحقق وتُوسم بصدق",
       "shot.caption": "مركز القيادة يعرض الحالة الحية للمحرّك والعتاد والموديلات.",
+
+      "watch.title": "شاهد UME أثناء العمل",
+      "watch.sub":
+        "جولة حقيقية داخل البرنامج — حلقة أدوات الوكيل، اكتشاف العتاد، سلاسل الهندسة العكسية، MCP، والواجهة العربية.",
 
       "dl.title": "تحميل HopaaCode UME",
       "dl.sub":
