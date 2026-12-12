@@ -137,6 +137,7 @@
         "© 2026 HopaaCode. All rights reserved. HopaaCode UME is proprietary software.",
       "footer.admin": "Admin",
       "footer.contact": "Contact",
+      "footer.facebookPage": "Facebook Page",
       "footer.note":
         "Model names and trademarks belong to their respective owners. HopaaCode UME is not affiliated with model vendors.",
 
@@ -297,6 +298,7 @@
         "© 2026 HopaaCode. جميع الحقوق محفوظة. HopaaCode UME برنامج احتكاري.",
       "footer.admin": "الإدارة",
       "footer.contact": "تواصل",
+      "footer.facebookPage": "صفحة فيسبوك",
       "footer.note":
         "أسماء الموديلات وعلاماتها التجارية ملك لأصحابها. HopaaCode UME غير مرتبط بمورّدي الموديلات.",
 

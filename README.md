@@ -86,4 +86,5 @@ keep their own licenses.
 
 ## Contact
 
-https://www.facebook.com/share/1AH7px8mXe/
+- Facebook page: https://www.facebook.com/profile.php?id=61597264150286
+- Facebook (personal profile): https://www.facebook.com/share/1AH7px8mXe/
