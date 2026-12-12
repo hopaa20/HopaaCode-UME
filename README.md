@@ -7,7 +7,7 @@ your own hardware, with optional cloud providers, agents, multi-model pipelines,
 an authenticated local OpenAI-compatible API. It opens a real Win32 + WebView2 window â€” not a
 browser tab.
 
-- **Version:** 0.1.0
+- **Version:** 0.4.0
 - **Platform:** Windows 10 (1809+) and Windows 11, x64
 - **Website:** https://hopaa20.github.io/HopaaCode-UME/
 - **Owner:** HopaaCode â€” https://www.facebook.com/share/1AH7px8mXe/
@@ -16,19 +16,18 @@ browser tab.
 
 | File | Size | SHA-256 |
 | --- | --- | --- |
-| [Windows installer](https://github.com/hopaa20/HopaaCode-UME/releases/latest/download/HopaaCode_UME_Setup_x64.exe) | 12.7 MB | `bc9ae1cb9ff2ce5c719f682279eadde1047eced87c31d42d6b4fe90d0eb4d53d` |
-| [Portable edition](https://github.com/hopaa20/HopaaCode-UME/releases/latest/download/HopaaCode_UME_Portable_x64.zip) | 23.5 MB | `51ace145777ead3fefe868bddb083d32624a2c81f1e527faf55c3ffd0fb0be1e` |
-| [GPU Pack (CUDA / Vulkan)](https://github.com/hopaa20/HopaaCode-UME/releases/latest/download/HopaaCode_UME_GPU_Setup_x64.exe) | 353.6 MB | `d585d8932f983eef23f9b1e78e0f7b84422630f49b0146c9e74835be725df35b` |
-| [Release notes (PDF)](https://github.com/hopaa20/HopaaCode-UME/releases/latest/download/HopaaCode_UME_Release_Notes.pdf) | 10.5 KB | `64dac2c48da018bde975a9858a21ecdcc3d54154cad6deb42738a12261c9582f` |
+| [Windows installer — All-in-One (CPU + CUDA 12.4 + Vulkan)](https://github.com/hopaa20/HopaaCode-UME/releases/latest/download/HopaaCode_UME_AllInOne_Setup_x64.exe) | 366.4 MB | `1f2ed8f7f787df77d837dd097e2a8a3859eaac480b73a5246d088525ce3dbfcf` |
+| [Source archive](https://github.com/hopaa20/HopaaCode-UME/releases/latest/download/HopaaCode_UME_Source.zip) | 3.5 MB | `84b8f49f32b50941a0dba3cbdf01e81288b33a33d0b4e322d62f3d22e2e59e01` |
+| [Release notes (PDF)](https://github.com/hopaa20/HopaaCode-UME/releases/latest/download/RELEASE_NOTES.pdf) | 13 KB | `d672135b7a1a8b69a1cda3360330249963fe0480ef1f589ec8ab82670d351350` |
 
 The full checksum list is available as
-[HopaaCode_UME_SHA256SUMS.txt](https://github.com/hopaa20/HopaaCode-UME/releases/latest/download/HopaaCode_UME_SHA256SUMS.txt)
+[SHA256SUMS.txt](https://github.com/hopaa20/HopaaCode-UME/releases/latest/download/SHA256SUMS.txt)
 and in [SHA256SUMS.txt](SHA256SUMS.txt).
 
-> **Update 2026-12-08 — cloud chat fix.** The 0.1.0 packages were rebuilt so Chat can select a
-> configured provider, load its live model list and route the request explicitly. The SHA-256
-> digests changed: if you installed the earlier build, download again and check the checksums.
-> Details: [discussions/2](https://github.com/hopaa20/HopaaCode-UME/discussions/2).
+> **Update 2026-12-09 — 0.4.0.** External toolchains (Ghidra, the APK toolchain with
+> apktool/Egyca, and ILSpy) are detected, really tested and launched from the workbench
+> and through the agent; settings pages gained sticky headers and scroll controls.
+> Download again and check the new SHA-256 digests.
 
 > **Unsigned build.** SmartScreen may warn. Verify every file against the published SHA-256
 > digest before running it.
@@ -40,10 +39,13 @@ and in [SHA256SUMS.txt](SHA256SUMS.txt).
 - Model library, GGUF inspection, runtime manager and measured benchmarks.
 - OpenAI-compatible and Anthropic adapters with DPAPI-stored keys and model discovery.
 - Chat model-source selector: local engine or a configured provider, with its live model list.
-- Agent workspace, planner â†’ worker â†’ critic pipelines and persisted run history.
+- Agent workspace and inline agent chat, planner/worker/critic pipelines, persisted
+  run history, interactive approvals and the GodMode multi-model race filter.
+- Reverse-engineering toolchain detection & launch (Ghidra / APK / ILSpy) from the UI and the agent.
 - Out-of-process plugins with a hard timeout and an invoke tester.
 - Authenticated loopback API, update check and SHA-256 verified downloads.
-- English and Arabic, light and dark themes, fifteen sections.
+- English and full Arabic (RTL), seven themes, seventeen sections.
+- One All-in-One installer with CPU, CUDA 12.4 and Vulkan backends.
 
 ## What this release does not claim
 

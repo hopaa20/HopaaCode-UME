@@ -13,7 +13,7 @@
       "nav.download": "Download",
       "lang.other": "العربية",
 
-      "hero.badge": "v0.1.0 · Windows 10/11 x64",
+      "hero.badge": "v0.4.0 · Windows 10/11 x64",
       "hero.title":
         'ONE ENGINE.<br />EVERY MODEL.<br /><span>UNLIMITED POSSIBILITIES.</span>',
       "hero.sub":
@@ -22,14 +22,14 @@
       "hero.github": "View on GitHub",
       "hero.note": "Free to download. Unsigned build — verify the SHA-256 digest before running.",
 
-      "update.title": "Updated 2026-12-08 — cloud providers now work in Chat",
+      "update.title": "Updated 2026-12-09 — 0.4.0: agent chat, GodMode and external toolchains (Ghidra, APK, ILSpy)",
       "update.body":
-        "The rebuilt 0.1.0 packages fix the model source: choose any configured provider in Chat, load its live model list, and route the request explicitly. SHA-256 digests changed, so re-download if you installed the earlier build.",
-      "update.link": "Read the update",
+        "0.4.0 connects the agent and the reverse-engineering workbench to Ghidra, the APK toolchain (apktool/Egyca) and ILSpy — detection, real version tests and launch from the app. It also adds inline agent chat with approvals, the GodMode multi-model race filter, keyless local providers, and one All-in-One installer with CPU, CUDA 12.4 and Vulkan backends.",
+      "update.link": "View release v0.4.0",
 
       "trust.native": "Native Win32 + WebView2",
       "trust.local": "Local GGUF inference",
-      "trust.gpu": "Optional CUDA / Vulkan",
+      "trust.gpu": "CUDA 12.4 + Vulkan included",
       "trust.api": "OpenAI-compatible local API",
 
       "features.title": "Built as a real desktop app",
@@ -48,16 +48,16 @@
       "f4.t": "Cloud and hybrid routing",
       "f4.d":
         "OpenAI-compatible and Anthropic adapters with DPAPI-stored keys. Chat has a model-source selector: pick a configured provider, fetch its live model list, and route the request explicitly.",
-      "f5.t": "Agents and multi-model runs",
+      "f5.t": "Permissioned agents",
       "f5.d":
-        "A bounded tool-use agent workspace and planner → worker → critic pipelines with persisted run history and honest partial results.",
-      "f6.t": "Plugins, API and updates",
+        "A tool registry with read/write roots, shell and network allow-lists, and an interactive approval gate. Approve once, for the run, always, or deny — enforced by the engine and written to the audit log.",
+      "f6.t": "Reverse engineering, MCP and plugins",
       "f6.d":
-        "Out-of-process plugins with a hard timeout, an authenticated local API, and update checks with SHA-256 verified downloads that never auto-install.",
+        "Inspect PE/ELF/Mach-O files, read strings, disassemble x86/x64 and patch with mandatory backups and undo. Connect MCP servers or serve the engine over MCP. Plugins, an authenticated API and verified updates remain.",
 
       "shot.title": "Everything in one window",
       "shot.sub":
-        "Fifteen sections cover chat, models, runtime, providers, agents, orchestration, plugins, hardware, performance and settings. English and Arabic, light and dark.",
+        "Seventeen sections cover chat, models, runtime, providers, agents, reverse engineering, MCP, orchestration, plugins, hardware, performance and settings. English and Arabic, six themes plus high contrast.",
       "shot.b1": "Authenticated loopback API, no external service required",
       "shot.b2": "SQLite history for models, conversations and benchmarks",
       "shot.b3": "Per-provider health checks with explicit failure states",
@@ -66,14 +66,14 @@
 
       "dl.title": "Download HopaaCode UME",
       "dl.sub":
-        "Version 0.1.0 for Windows 10 (1809+) and Windows 11, x64. The base installer is CPU-only; GPU acceleration is a separate optional pack.",
+        "Version 0.4.0 for Windows 10 (1809+) and Windows 11, x64. One All-in-One installer includes the CPU, CUDA 12.4 and Vulkan backends. Model weights are not bundled — bring your own GGUF files.",
       "dl.recommended": "Recommended",
       "dl.installer": "Windows installer",
       "dl.installerDesc":
-        "Per-user NSIS installer with shortcuts, docs and the bundled sample plugin. No administrator rights required.",
-      "dl.portable": "Portable edition",
-      "dl.portableDesc":
-        "Self-contained ZIP that keeps settings and models in a data folder beside the executable and writes nothing to AppData or the registry.",
+        "Single All-in-One per-user NSIS installer (CPU + CUDA 12.4 + Vulkan) with shortcuts, docs and the bundled sample plugin. No administrator rights required. Unsigned — verify SHA-256.",
+      "dl.source": "Source archive",
+      "dl.sourceDesc":
+        "Buildable source archive (228 files): C++20 engine, React UI, tests and scripts. No model weights are included, and the proprietary license applies.",
       "dl.gpu": "GPU Pack",
       "dl.gpuDesc":
         "Optional CUDA 12.4 and Vulkan backends, installed separately over the base app. Requires a supported GPU and disk space.",
@@ -92,7 +92,7 @@
       "req.ramLabel": "Memory",
       "req.ram": "8 GB minimum, 16 GB recommended",
       "req.diskLabel": "Disk",
-      "req.disk": "About 250 MB for the app, plus space for your models",
+      "req.disk": "366 MB All-in-One installer, plus space for your models",
 
       "members.title": "Join the HopaaCode community",
       "members.sub":
@@ -175,7 +175,7 @@
       "nav.download": "تحميل",
       "lang.other": "English",
 
-      "hero.badge": "الإصدار 0.1.0 · ويندوز 10/11 x64",
+      "hero.badge": "الإصدار 0.4.0 · ويندوز 10/11 x64",
       "hero.title":
         'محرّك واحد.<br />كل الموديلات.<br /><span>إمكانيات بلا حدود.</span>',
       "hero.sub":
@@ -184,14 +184,14 @@
       "hero.github": "عرض على GitHub",
       "hero.note": "التحميل مجاني. النسخة غير موقّعة — تحقق من بصمة SHA-256 قبل التشغيل.",
 
-      "update.title": "تحديث 2026-12-08 — المزوّدون السحابيون يعملون الآن في الدردشة",
+      "update.title": "تحديث 2026-12-09 — 0.4.0: محادثة الوكيل، GodMode، وسلاسل أدوات خارجية (Ghidra وAPK وILSpy)",
       "update.body":
-        "حِزم 0.1.0 المعاد بناؤها تصلح مصدر النموذج: اختر أي مزوّد مُعدّ في الدردشة، وتُجلب قائمة موديلاته الحقيقية، ويُوجَّه الطلب صراحةً. تغيّرت بصمات SHA-256، فأعد التنزيل إن كنت ثبّتت البناء السابق.",
-      "update.link": "اقرأ التحديث",
+        "يربط 0.4.0 الوكيل وورشة الهندسة العكسية بسلاسل الأدوات الفعلية على الجهاز: Ghidra وحزمة APK ‏(apktool/Egyca) وILSpy — كشفًا واختبار إصدار حقيقيًا وتشغيلًا من داخل التطبيق. كما يضيف محادثة وكيل داخل نافذة الشات مع موافقات فورية، وفلتر GodMode لمسابقة عدة موديلات واختيار الأفضل، ومزوّدين محليين بدون مفاتيح، ومثبّتًا واحدًا All-in-One ‏(CPU + CUDA 12.4 + Vulkan).",
+      "update.link": "عرض الإصدار 0.4.0",
 
       "trust.native": "Win32 + WebView2 أصلي",
       "trust.local": "استدلال GGUF محلي",
-      "trust.gpu": "CUDA / Vulkan اختياري",
+      "trust.gpu": "CUDA 12.4 + Vulkan مدمجان",
       "trust.api": "API محلي متوافق مع OpenAI",
 
       "features.title": "مبني كتطبيق سطح مكتب حقيقي",
@@ -210,16 +210,16 @@
       "f4.t": "سحابة وتوجيه هجين",
       "f4.d":
         "محوّلات متوافقة مع OpenAI وAnthropic بمفاتيح محفوظة عبر DPAPI. في الدردشة مبدّل لمصدر النموذج: اختر مزوّدًا مُعدًّا، واجلب قائمة موديلاته الحقيقية، ووجّه الطلب صراحةً.",
-      "f5.t": "وكلاء وتشغيل متعدد الموديلات",
+      "f5.t": "وكلاء بأذونات",
       "f5.d":
-        "مساحة عمل وكيل بأدوات محدودة، وخطوط planner ← worker ← critic مع سجل تشغيل محفوظ ونتائج جزئية صادقة.",
-      "f6.t": "إضافات وAPI وتحديثات",
+        "سجل أدوات بمسارات قراءة وكتابة، وقوائم سماح للطرفية والشبكة، وبوابة موافقة تفاعلية. اسمح مرة واحدة أو للجلسة أو دائماً، أو ارفض — يفرضها المحرّك وتُسجَّل في سجل التدقيق.",
+      "f6.t": "هندسة عكسية وMCP وإضافات",
       "f6.d":
-        "إضافات في عملية منفصلة بمهلة صارمة، وAPI محلي موثّق، وفحص تحديثات مع تنزيل موثّق بـ SHA-256 لا يُثبَّت تلقائيًا.",
+        "افحص ملفات PE/ELF/Mach-O، واقرأ النصوص، وفكّك شيفرة x86/x64، ورقّع بنسخ احتياطية إلزامية وتراجع. اتصل بخوادم MCP أو قدّم المحرّك عبر MCP. تبقى الإضافات وAPI الموثّق والتحديثات المتحققة.",
 
       "shot.title": "كل شيء في نافذة واحدة",
       "shot.sub":
-        "خمسة عشر قسمًا تغطي الدردشة والموديلات والتشغيل والمزوّدين والوكلاء والتنسيق والإضافات والعتاد والأداء والإعدادات. عربي وإنجليزي، فاتح وداكن.",
+        "سبعة عشر قسمًا تغطي الدردشة والموديلات والتشغيل والمزوّدين والوكلاء والهندسة العكسية وMCP والتنسيق والإضافات والعتاد والأداء والإعدادات. عربي وإنجليزي، وستة ثيمات مع تباين عالٍ.",
       "shot.b1": "API محلي موثّق على loopback دون خدمة خارجية",
       "shot.b2": "سجل SQLite للموديلات والمحادثات والقياسات",
       "shot.b3": "فحص صحة لكل مزوّد مع حالات فشل واضحة",
@@ -228,14 +228,14 @@
 
       "dl.title": "تحميل HopaaCode UME",
       "dl.sub":
-        "الإصدار 0.1.0 لويندوز 10 (1809+) وويندوز 11، x64. المثبّت الأساسي يعمل على المعالج فقط؛ تسريع GPU حزمة اختيارية منفصلة.",
+        "الإصدار 0.4.0 لويندوز 10 (1809+) وويندوز 11، x64. مثبّت All-in-One واحد يشمل CPU وCUDA 12.4 وVulkan. لا تُرفق أوزان موديلات — أحضر ملفات GGUF بنفسك.",
       "dl.recommended": "موصى به",
       "dl.installer": "مثبّت ويندوز",
       "dl.installerDesc":
-        "مثبّت NSIS للمستخدم الحالي مع اختصارات ووثائق وإضافة العيّنة. لا يحتاج صلاحيات مدير.",
-      "dl.portable": "النسخة المحمولة",
-      "dl.portableDesc":
-        "ملف ZIP مكتفٍ ذاتيًا يحفظ الإعدادات والموديلات في مجلد data بجوار الملف التنفيذي، ولا يكتب في AppData أو السجل.",
+        "مثبّت NSIS واحد All-in-One ‏(CPU + CUDA 12.4 + Vulkan) للمستخدم الحالي مع اختصارات ووثائق وإضافة العيّنة. لا يحتاج صلاحيات مدير. غير موقّع — تحقق من SHA-256.",
+      "dl.source": "أرشيف السورس",
+      "dl.sourceDesc":
+        "أرشيف سورس قابل للبناء (228 ملف): محرك C++20 وواجهة React واختبارات وسكربتات. لا يشمل أوزان موديلات، وينطبق عليه الترخيص Proprietary.",
       "dl.gpu": "حزمة GPU",
       "dl.gpuDesc":
         "خلفيات CUDA 12.4 وVulkan اختيارية تُثبَّت منفصلة فوق التطبيق الأساسي. تحتاج GPU مدعومًا ومساحة قرص.",
@@ -254,7 +254,7 @@
       "req.ramLabel": "الذاكرة",
       "req.ram": "8 جيجابايت كحد أدنى، ويُفضّل 16",
       "req.diskLabel": "القرص",
-      "req.disk": "حوالي 250 ميجابايت للتطبيق، إضافة لمساحة الموديلات",
+      "req.disk": "مثبّت All-in-One بحجم 366 ميجابايت، إضافة لمساحة الموديلات",
 
       "members.title": "انضم إلى مجتمع HopaaCode",
       "members.sub":

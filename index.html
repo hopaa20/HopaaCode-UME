@@ -42,7 +42,7 @@
         "name": "HopaaCode UME",
         "applicationCategory": "DeveloperApplication",
         "operatingSystem": "Windows 10, Windows 11",
-        "softwareVersion": "0.1.0",
+        "softwareVersion": "0.4.0",
         "description": "A native Windows desktop app for running GGUF models locally, with optional cloud providers, agents, plugins and an OpenAI-compatible local API.",
         "url": "https://hopaa20.github.io/HopaaCode-UME/",
         "downloadUrl": "https://github.com/hopaa20/HopaaCode-UME/releases/latest",
@@ -105,7 +105,7 @@
           <div class="hero-copy">
             <div class="pill">
               <span class="dot"></span>
-              <span data-i18n="hero.badge">v0.1.0 · Windows 10/11 x64</span>
+              <span data-i18n="hero.badge">v0.4.0 · Windows 10/11 x64</span>
             </div>
             <h1 data-i18n="hero.title">
               ONE ENGINE.<br />EVERY MODEL.<br /><span>UNLIMITED POSSIBILITIES.</span>
@@ -153,17 +153,19 @@
       <section class="update-banner wrap" id="update" aria-labelledby="update-title">
         <div>
           <strong id="update-title" data-i18n="update.title"
-            >Updated 2026-12-08 — cloud providers now work in Chat</strong
+            >Updated 2026-12-09 — 0.4.0: agent chat, GodMode and external toolchains (Ghidra, APK, ILSpy)</strong
           >
           <p data-i18n="update.body">
-            The rebuilt 0.1.0 packages fix the model source: choose any configured provider in
-            Chat, load its live model list, and route the request explicitly. SHA-256 digests
-            changed, so re-download if you installed the earlier build.
+            0.4.0 connects the agent and the reverse-engineering workbench to Ghidra, the APK
+            toolchain (apktool/Egyca) and ILSpy — detection, real version tests and launch
+            from the app. It also adds inline agent chat with approvals, the GodMode
+            multi-model race filter, keyless local providers, and one All-in-One installer
+            with CPU, CUDA 12.4 and Vulkan backends.
           </p>
         </div>
         <a
           class="btn ghost"
-          href="https://github.com/hopaa20/HopaaCode-UME/discussions/2"
+          href="https://github.com/hopaa20/HopaaCode-UME/releases/tag/v0.4.0"
           target="_blank"
           rel="noopener"
           data-i18n="update.link"
@@ -174,7 +176,7 @@
       <section class="strip wrap" aria-label="Highlights">
         <div data-i18n="trust.native">Native Win32 + WebView2</div>
         <div data-i18n="trust.local">Local GGUF inference</div>
-        <div data-i18n="trust.gpu">Optional CUDA / Vulkan</div>
+        <div data-i18n="trust.gpu">CUDA 12.4 + Vulkan included</div>
         <div data-i18n="trust.api">OpenAI-compatible local API</div>
       </section>
 
@@ -223,18 +225,20 @@
           </article>
           <article class="card">
             <div class="icon">✦</div>
-            <h3 data-i18n="f5.t">Agents and multi-model runs</h3>
+            <h3 data-i18n="f5.t">Permissioned agents</h3>
             <p data-i18n="f5.d">
-              A bounded tool-use agent workspace and planner → worker → critic pipelines with
-              persisted run history and honest partial results.
+              A tool registry with read/write roots, shell and network allow-lists, and an
+              interactive approval gate. Approve once, for the run, always, or deny — enforced
+              by the engine and written to the audit log.
             </p>
           </article>
           <article class="card">
             <div class="icon">⛭</div>
-            <h3 data-i18n="f6.t">Plugins, API and updates</h3>
+            <h3 data-i18n="f6.t">Reverse engineering, MCP and plugins</h3>
             <p data-i18n="f6.d">
-              Out-of-process plugins with a hard timeout, an authenticated local API, and update
-              checks with SHA-256 verified downloads that never auto-install.
+              Inspect PE/ELF/Mach-O files, read strings, disassemble x86/x64 and patch with
+              mandatory backups and undo. Connect MCP servers or serve the engine over MCP.
+              Plugins, an authenticated API and verified updates remain.
             </p>
           </article>
         </div>
@@ -244,8 +248,9 @@
         <div>
           <h2 data-i18n="shot.title">Everything in one window</h2>
           <p data-i18n="shot.sub">
-            Fifteen sections cover chat, models, runtime, providers, agents, orchestration,
-            plugins, hardware, performance and settings. English and Arabic, light and dark.
+            Seventeen sections cover chat, models, runtime, providers, agents, reverse
+            engineering, MCP, orchestration, plugins, hardware, performance and settings.
+            English and Arabic, six themes plus high contrast.
           </p>
           <ul class="checks">
             <li data-i18n="shot.b1">Authenticated loopback API, no external service required</li>
@@ -272,8 +277,9 @@
         <div class="section-head">
           <h2 data-i18n="dl.title">Download HopaaCode UME</h2>
           <p data-i18n="dl.sub">
-            Version 0.1.0 for Windows 10 (1809+) and Windows 11, x64. The base installer is
-            CPU-only; GPU acceleration is a separate optional pack.
+            Version 0.4.0 for Windows 10 (1809+) and Windows 11, x64. One All-in-One installer
+            includes the CPU, CUDA 12.4 and Vulkan backends. Model weights are not bundled —
+            bring your own GGUF files.
           </p>
         </div>
 
@@ -282,46 +288,32 @@
             <div class="dl-tag" data-i18n="dl.recommended">Recommended</div>
             <h3 data-i18n="dl.installer">Windows installer</h3>
             <p data-i18n="dl.installerDesc">
-              Per-user NSIS installer with shortcuts, docs and the bundled sample plugin. No
-              administrator rights required.
+              Single All-in-One per-user NSIS installer (CPU + CUDA 12.4 + Vulkan) with shortcuts,
+              docs and the bundled sample plugin. No administrator rights required. Unsigned —
+              verify the SHA-256 digest.
             </p>
-            <div class="meta"><span>12.7 MB</span><span>0.1.0</span></div>
+            <div class="meta"><span>366.4 MB</span><span>0.4.0</span></div>
             <a
               class="btn primary"
-              href="https://github.com/hopaa20/HopaaCode-UME/releases/latest/download/HopaaCode_UME_Setup_x64.exe"
+              href="https://github.com/hopaa20/HopaaCode-UME/releases/latest/download/HopaaCode_UME_AllInOne_Setup_x64.exe"
               ><span data-i18n="dl.download">Download</span> .exe</a
             >
-            <code class="hash">bc9ae1cb…0eb4d53d</code>
+            <code class="hash">1f2ed8f7…ce3dbfcf</code>
           </article>
 
           <article class="dl-card">
-            <h3 data-i18n="dl.portable">Portable edition</h3>
-            <p data-i18n="dl.portableDesc">
-              Self-contained ZIP that keeps settings and models in a data folder beside the
-              executable and writes nothing to AppData or the registry.
+            <h3 data-i18n="dl.source">Source archive</h3>
+            <p data-i18n="dl.sourceDesc">
+              Buildable source archive (228 files): C++20 engine, React UI, tests and scripts.
+              No model weights are included, and the proprietary license applies.
             </p>
-            <div class="meta"><span>23.5 MB</span><span>0.1.0</span></div>
+            <div class="meta"><span>3.5 MB</span><span>0.4.0</span></div>
             <a
               class="btn ghost"
-              href="https://github.com/hopaa20/HopaaCode-UME/releases/latest/download/HopaaCode_UME_Portable_x64.zip"
+              href="https://github.com/hopaa20/HopaaCode-UME/releases/latest/download/HopaaCode_UME_Source.zip"
               ><span data-i18n="dl.download">Download</span> .zip</a
             >
-            <code class="hash">51ace145…0fb0be1e</code>
-          </article>
-
-          <article class="dl-card">
-            <h3 data-i18n="dl.gpu">GPU Pack</h3>
-            <p data-i18n="dl.gpuDesc">
-              Optional CUDA 12.4 and Vulkan backends, installed separately over the base app.
-              Requires a supported GPU and disk space.
-            </p>
-            <div class="meta"><span>353.6 MB</span><span>0.1.0</span></div>
-            <a
-              class="btn ghost"
-              href="https://github.com/hopaa20/HopaaCode-UME/releases/latest/download/HopaaCode_UME_GPU_Setup_x64.exe"
-              ><span data-i18n="dl.download">Download</span> GPU Pack</a
-            >
-            <code class="hash">d585d893…725df35b</code>
+            <code class="hash">84b8f49f…e2e59e01</code>
           </article>
         </div>
 
@@ -332,13 +324,13 @@
             running it.
           </span>
           <a
-            href="https://github.com/hopaa20/HopaaCode-UME/releases/latest/download/HopaaCode_UME_SHA256SUMS.txt"
+            href="https://github.com/hopaa20/HopaaCode-UME/releases/latest/download/SHA256SUMS.txt"
             data-i18n="dl.checksums"
             >SHA-256 checksums</a
           >
           ·
           <a
-            href="https://github.com/hopaa20/HopaaCode-UME/releases/latest/download/HopaaCode_UME_Release_Notes.pdf"
+            href="https://github.com/hopaa20/HopaaCode-UME/releases/latest/download/RELEASE_NOTES.pdf"
             data-i18n="dl.notes"
             >Release notes (PDF)</a
           >
@@ -350,7 +342,7 @@
             <div><b data-i18n="req.osLabel">OS</b><span data-i18n="req.os">Windows 10 1809+ or Windows 11, x64</span></div>
             <div><b data-i18n="req.webviewLabel">Runtime</b><span data-i18n="req.webview">Microsoft Edge WebView2 Evergreen (included in Windows 11)</span></div>
             <div><b data-i18n="req.ramLabel">Memory</b><span data-i18n="req.ram">8 GB minimum, 16 GB recommended</span></div>
-            <div><b data-i18n="req.diskLabel">Disk</b><span data-i18n="req.disk">About 250 MB for the app, plus space for your models</span></div>
+            <div><b data-i18n="req.diskLabel">Disk</b><span data-i18n="req.disk">366 MB All-in-One installer, plus space for your models</span></div>
           </div>
         </div>
       </section>

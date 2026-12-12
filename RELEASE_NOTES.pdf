@@ -12,13 +12,13 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
 endobj
 5 0 obj
-<< /Length 3368 >>
+<< /Length 3417 >>
 stream
 BT
 /F1 9.5 Tf
 12.5 TL
 54 748 Td
-(HopaaCode UME 0.1.0 ??" Release Notes) Tj
+(HopaaCode UME 0.2.0 ??" Release Notes) Tj
 T*
 () Tj
 T*
@@ -32,9 +32,9 @@ T*
 T*
 () Tj
 T*
-(- Version: 0.1.0) Tj
+(- Version: 0.2.0) Tj
 T*
-(- Release date: 2026-12-07) Tj
+(- Release date: 2026-12-08) Tj
 T*
 (- Platform: Windows 10 \(1809+\) and Windows 11, x64) Tj
 T*
@@ -42,71 +42,175 @@ T*
 T*
 () Tj
 T*
-(This is the first packaged Windows release of HopaaCode UME: a genuine, installable) Tj
+(HopaaCode UME 0.2.0 turns the 0.1.0 engine into a complete local agent platform: a real) Tj
 T*
-(desktop application that runs GGUF models locally, with a native Win32 + WebView2 window, a) Tj
+(permissioned tool registry, an interactive approval gate, a reverse-engineering workbench) Tj
 T*
-(native engine and an authenticated local API.) Tj
+(and) Tj
+T*
+(Model Context Protocol support in both directions. The UI gains six selectable themes plus a) Tj
+T*
+(high-contrast theme and honest model filters for free, uncensored and paid models.) Tj
 T*
 () Tj
 T*
-(Highlights) Tj
+(What is new in 0.2.0) Tj
 T*
 () Tj
 T*
-(- A real Windows application. ume_shell.exe opens a native window, starts its own) Tj
+(Real tools with a permission policy) Tj
 T*
-(engine on a free loopback port and hosts the interface in WebView2. No browser tab is) Tj
+() Tj
 T*
-(opened,) Tj
+(- Built-in tool registry \(30+ tools\): read, write, edit, list, stat, search, copy, move,) Tj
 T*
-(and closing the window stops the engine.) Tj
+(hash and diff files; quarantine-style delete instead of a hard unlink; argv-only command) Tj
 T*
-(- Real local inference. Load a GGUF and generate through llama.cpp, with streamed output,) Tj
+(execution; HTTP requests; archive create/list/extract; and the reverse-engineering tools.) Tj
 T*
-(measured time-to-first-token and tokens/second.) Tj
+(- Enforced policy, not suggestions. Every call is checked by the engine against read and) Tj
 T*
-(- Optional GPU acceleration. A separate GPU Pack installer adds llama.cpp CUDA 12.4 and) Tj
+(write roots, a sensitive-path block list, shell program allow-lists and network host) Tj
 T*
-(Vulkan backends. The base install stays CPU-only and remains fully usable without it.) Tj
+(allow-lists. The agent cannot talk its way past the policy.) Tj
 T*
-(- Professional installer. Per-user NSIS installer: welcome, license, directory choice,) Tj
+(- Interactive approval gate. When a tool needs approval the run pauses in) Tj
 T*
-(desktop and Start Menu shortcuts, finish/launch, and a complete uninstaller that preserves) Tj
+(awaiting_approval and the desktop app asks: allow once, allow for this run, always allow,) Tj
 T*
-(your data.) Tj
+(or deny. The decision is enforced server-side and recorded in the audit log. Denials are fed) Tj
 T*
-(- Portable edition. A self-contained ZIP that keeps all settings and models in a data\\) Tj
+(back to the model as a blocked tool result so it can continue honestly.) Tj
 T*
-(folder beside the executable and writes nothing to %LOCALAPPDATA% or the registry.) Tj
+(- Per-agent policy editor. Default decision, per-tool overrides, allowed roots, shell and) Tj
 T*
-(- Self-contained runtime. The Visual C++ 2015-2022 runtime is bundled app-locally, so no) Tj
+(network switches and binary-patching permission are edited per agent.) Tj
 T*
-(separate runtime installation is required.) Tj
+(- Audit trail. Tool calls, approvals, denials, reverse-engineering sessions and patches) Tj
 T*
-(- Cloud providers. Real OpenAI-compatible and Anthropic adapters with streaming,) Tj
+(are written to the local security event log.) Tj
 T*
-(DPAPI-stored keys, connection tests, model discovery \(fetch the provider's model list and) Tj
+() Tj
 T*
-(pick a default\) and provider management in the app.) Tj
+(Reverse-engineering workbench) Tj
 T*
-(- Agents and orchestration. A bounded tool-use agent workspace and planner ??' worker ??') Tj
+() Tj
 T*
-(critic pipelines across local and cloud models, with persisted run history.) Tj
+(- Binary inspection for PE, ELF and Mach-O: format, architecture, bitness, entry point,) Tj
 T*
-(- Plugins. Out-of-process JSON-lines plugins with scan, enable/disable, an invoke tester) Tj
+(image base, section table with entropy, imports, exports, resources, hashes \(MD5/SHA-1/) Tj
 T*
-(and a hard timeout; a sample plugin ships with the app.) Tj
+(SHA-256\), overlay and packing hints, and mitigation flags \(ASLR, DEP, CFG, high entropy,) Tj
 T*
-(- Verified updates. Manifest check and SHA-256 verified download. The app never executes) Tj
+(signature and debug-symbol presence\).) Tj
 T*
-(the downloaded installer.) Tj
+(- Strings and hex viewer with offset navigation, encoding labels and pattern search.) Tj
 T*
-(- Honest status. DirectML is not implemented and is labelled as such. A GPU backend is) Tj
+(- Real x86 / x86-64 disassembly using a vendored distorm3 decoder \(BSD licensed\). ARM64) Tj
 T*
-(reported as experimental until a GPU run has actually succeeded on the machine. Cloud) Tj
+(disassembly is not implemented and is reported as unsupported.) Tj
 T*
-(adapters are verified against a local mock, not claimed as live-tested.) Tj
+(- Binary patching with mandatory safety. A backup is written before every patch, the) Tj
+T*
+(original can be restored with one click, dry-run is the default, and patching the original) Tj
+T*
+(requires explicit confirmation. PE checksums are recalculated after a patch.) Tj
+T*
+(- Archives. Create, list and extract ZIP files \(miniz\), with path-traversal protection.) Tj
+T*
+(- All of this is exposed both in the UI and as agent tools, so an agent can inspect and) Tj
+T*
+(patch) Tj
+T*
+(binaries under the same approval policy.) Tj
+T*
+() Tj
+T*
+(MCP client and server) Tj
+T*
+ET
+
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 3044 >>
+stream
+BT
+/F1 9.5 Tf
+12.5 TL
+54 748 Td
+() Tj
+T*
+(- Client: register MCP servers over Streamable HTTP or a local stdio process, test and) Tj
+T*
+(discover their tools, call them from the UI, and expose them to agents as) Tj
+T*
+(mcp:<server>:<tool>. Tokens are stored with DPAPI.) Tj
+T*
+(- Server: the engine itself serves its built-in tools over MCP at POST /mcp using the) Tj
+T*
+(local API bearer token, so other MCP clients can drive HopaaCode UME.) Tj
+T*
+(- Policy-aware: MCP calls are subject to the same network and approval rules as built-in) Tj
+T*
+(tools.) Tj
+T*
+() Tj
+T*
+(Model discovery filters) Tj
+T*
+() Tj
+T*
+(- Free / uncensored / paid filters on fetched provider model lists, available in Provider) Tj
+T*
+(Manager and in Chat.) Tj
+T*
+(- Honest provenance. A model is classified from provider-declared pricing, provider tags,) Tj
+T*
+(curated name matches for common uncensored/abliterated families, or your own editable tags.) Tj
+T*
+(The UI states which source was used, and models with no evidence stay labelled unknown) Tj
+T*
+(instead of being guessed.) Tj
+T*
+(- Editable user tags per provider and model, stored in the provider configuration and) Tj
+T*
+(taking priority over provider and curated guesses.) Tj
+T*
+() Tj
+T*
+(Visual identity and themes) Tj
+T*
+() Tj
+T*
+(- Six themes plus high contrast: Midnight, Aurora, Graphite, Ocean, Daylight, Sand and a) Tj
+T*
+(high-contrast theme. Theme tokens drive panels, gradients, borders and status colours.) Tj
+T*
+(- New mark and wordmark that adapt to the active theme, with the tagline) Tj
+T*
+("ONE ENGINE. EVERY MODEL. UNLIMITED POSSIBILITIES.") Tj
+T*
+(- Theme picker in Settings and a quick cycle button in the top bar. Legacy dark and) Tj
+T*
+(light settings migrate to Midnight and Daylight.) Tj
+T*
+(- Full English and Arabic interface strings for the new pages and controls.) Tj
+T*
+() Tj
+T*
+(Everything from 0.1.0 still ships) Tj
+T*
+() Tj
+T*
+(- Native Win32 + WebView2 window, local llama.cpp inference, streamed chat with measured) Tj
+T*
+(tokens/second, cloud adapters, agents and orchestration, out-of-process plugins, verified) Tj
+T*
+(updates, per-user installer and portable edition.) Tj
 T*
 () Tj
 T*
@@ -118,30 +222,16 @@ T*
 T*
 (| --- | --- | --- |) Tj
 T*
-(| HopaaCode_UME_Setup_x64.exe | Windows installer \(per-user\) | ~12 MB |) Tj
+(| HopaaCode_UME_Setup_x64.exe | Windows installer \(per-user\) | ~13 MB |) Tj
 T*
 (| HopaaCode_UME_GPU_Setup_x64.exe | Optional GPU Pack \(CUDA + Vulkan\) | depends on build |) Tj
 T*
-(| HopaaCode_UME_Portable_x64.zip | Portable edition | ~24 MB |) Tj
+(| HopaaCode_UME_Portable_x64.zip | Portable edition | ~25 MB |) Tj
 T*
-(| HopaaCode_UME_Source.zip | Buildable source \(no models\) | ~2.9 MB |) Tj
+(| HopaaCode_UME_Source.zip | Buildable source \(no models\) | ~3.5 MB |) Tj
 T*
 (| HopaaCode_UME_SHA256SUMS.txt | SHA-256 digests | ??" |) Tj
 T*
-ET
-
-endstream
-endobj
-6 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
-endobj
-7 0 obj
-<< /Length 2925 >>
-stream
-BT
-/F1 9.5 Tf
-12.5 TL
-54 748 Td
 (| HopaaCode_UME_Release_Notes.pdf | These notes \(PDF\) | ??" |) Tj
 T*
 () Tj
@@ -162,6 +252,20 @@ T*
 T*
 () Tj
 T*
+ET
+
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 3056 >>
+stream
+BT
+/F1 9.5 Tf
+12.5 TL
+54 748 Td
 (No administrator rights are required. Data is stored in %LOCALAPPDATA%\\HopaaCode\\UME and is) Tj
 T*
 (kept on upgrade and uninstall \(silent uninstall always keeps it\).) Tj
@@ -204,17 +308,23 @@ T*
 T*
 (.gguf model.) Tj
 T*
-(2. Open AI Chat and generate.) Tj
+(2. Open AI Chat and generate. Switch the source to a configured provider and use the) Tj
 T*
-(3. Optionally open Provider Manager to add a cloud provider, Agent Workspace or) Tj
+(Free / Uncensored / Paid filters to narrow its model list.) Tj
 T*
-(Multi-Model Workspace to run a tool loop or pipeline, and Plugin Manager to scan the) Tj
+(3. Open Agent Workspace, choose tools and set a permission policy, then run a prompt that) Tj
 T*
-(bundled sample plugin.) Tj
+(uses a tool. Approve or deny the request in the dialog.) Tj
 T*
-(4. Review Hardware Monitor \(detected vs verified\) and Performance Center \(measured) Tj
+(4. Open Reverse Engineering to inspect a PE/ELF/Mach-O file, read strings, disassemble or) Tj
 T*
-(benchmarks\).) Tj
+(patch it \(dry-run first; backups are automatic\).) Tj
+T*
+(5. Open MCP Servers to connect an external MCP server, or point another MCP client at the) Tj
+T*
+(engine's own /mcp endpoint.) Tj
+T*
+(6. Pick a theme in Settings.) Tj
 T*
 () Tj
 T*
@@ -228,47 +338,19 @@ T*
 T*
 () Tj
 T*
-(- Native test suite: 295 checks, 0 failures \(cloud, agents, orchestration, plugins and) Tj
+(- Native test suite: 436 checks, 0 failures, including policy enforcement, model) Tj
 T*
-(updates tested against loopback mocks\).) Tj
+(classification, binary inspection and disassembly, patch/undo round trips, ZIP round trips,) Tj
 T*
-(- Desktop shell: window "HopaaCode UME" opened, engine child listened on 127.0.0.1:8737, the) Tj
+(tool registry calls, MCP JSON-RPC handling, and agent approval/denial behaviour.) Tj
 T*
-(built UI rendered, and the engine exited with the window.) Tj
+(- Desktop UI: TypeScript and production Vite build clean.) Tj
 T*
-(- SmolLM2-135M-Instruct Q4_K_M on CPU: 112.68 tok/s, TTFT 63 ms \(packaged portable) Tj
+(- Preserved 0.1.0 measurements: SmolLM2-135M-Instruct Q4_K_M on CPU 112.68 tok/s, TTFT) Tj
 T*
-(build; development build measured 136.8 tok/s\).) Tj
+(63 ms; GPU Pack CUDA 425.04 tok/s, Vulkan 280.75 tok/s.) Tj
 T*
-(- Same model with the GPU Pack: CUDA offloaded 31/31 layers, 425.04 tok/s, TTFT 133 ms;) Tj
-T*
-(Vulkan offloaded 31/31 layers, 280.75 tok/s, TTFT 4.01 s \(first-run pipeline setup\).) Tj
-T*
-(- Streaming chat: 11 SSE deltas at 123.4 tok/s, TTFT 25.4 ms.) Tj
-T*
-(- Installer: silent install, install-over-existing, path with spaces, uninstall and) Tj
-T*
-(reinstall) Tj
-T*
-(all passed; installed app served /api/health -> HTTP 200.) Tj
-T*
-ET
-
-endstream
-endobj
-8 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
-endobj
-9 0 obj
-<< /Length 2508 >>
-stream
-BT
-/F1 9.5 Tf
-12.5 TL
-54 748 Td
-(- Portable: extracted to a temp folder, served HTTP 200, created data\\, and left) Tj
-T*
-(%LOCALAPPDATA% unchanged.) Tj
+(- Cloud adapters remain verified against a local mock, not a live paid provider.) Tj
 T*
 () Tj
 T*
@@ -294,6 +376,20 @@ T*
 T*
 () Tj
 T*
+ET
+
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 2280 >>
+stream
+BT
+/F1 9.5 Tf
+12.5 TL
+54 748 Td
 (Known limitations) Tj
 T*
 () Tj
@@ -306,17 +402,25 @@ T*
 T*
 (- DirectML is not implemented.) Tj
 T*
+(- Disassembly supports x86 and x86-64 only; ARM64 is reported as unsupported.) Tj
+T*
+(- The reverse-engineering tools inspect and patch files; they are not a symbolic decompiler) Tj
+T*
+(and do not reconstruct source code.) Tj
+T*
 (- Cloud adapters are verified against a local mock; no live paid provider call was made.) Tj
 T*
 (Kinds) Tj
 T*
 (without an adapter are rejected rather than simulated.) Tj
 T*
-(- Agents expose no shell/network/write tool and have no approval gate; the step budget) Tj
+(- Model free/paid classification depends on published pricing or tags; when neither exists) Tj
 T*
-(bounds) Tj
+(it) Tj
 T*
-(every run.) Tj
+(is reported as unknown, and the "uncensored" tag is a heuristic based on names and tags, not) Tj
+T*
+(a guarantee about model behaviour.) Tj
 T*
 (- Plugins are process-isolated with a timeout, not OS-sandboxed, and are not) Tj
 T*
@@ -328,7 +432,7 @@ T*
 T*
 (- No TLS; LAN exposure is opt-in and sends the bearer token unencrypted.) Tj
 T*
-(- One active model at a time; concurrent generation returns busy.) Tj
+(- One active local model at a time; concurrent generation returns busy.) Tj
 T*
 (- The installers are unsigned; verify SHA-256 digests before running.) Tj
 T*
@@ -366,7 +470,7 @@ T*
 T*
 (PROPRIETARY_LICENSE.txt and THIRD_PARTY_NOTICES.txt. Third-party components remain under) Tj
 T*
-(their own licenses.) Tj
+(their own licenses. The bundled distorm3 decoder is BSD licensed; miniz is MIT licensed.) Tj
 T*
 () Tj
 T*
@@ -376,20 +480,6 @@ T*
 T*
 (<https://www.facebook.com/share/1AH7px8mXe/>) Tj
 T*
-ET
-
-endstream
-endobj
-10 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 11 0 R >>
-endobj
-11 0 obj
-<< /Length 44 >>
-stream
-BT
-/F1 9.5 Tf
-12.5 TL
-54 748 Td
 () Tj
 T*
 ET
@@ -404,14 +494,14 @@ xref
 0000000058 00000 n 
 0000000231 00000 n 
 0000000357 00000 n 
-0000003777 00000 n 
-0000003903 00000 n 
-0000006880 00000 n 
-0000007006 00000 n 
-0000009566 00000 n 
-0000009694 00000 n 
+0000003826 00000 n 
+0000003952 00000 n 
+0000007048 00000 n 
+0000007174 00000 n 
+0000010282 00000 n 
+0000010410 00000 n 
 trailer
 << /Size 12 /Root 1 0 R >>
 startxref
-9789
+12743
 %%EOF
